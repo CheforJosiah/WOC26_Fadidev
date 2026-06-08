@@ -1,0 +1,38 @@
+<header>
+  <div class="header-container">
+    <a routerLink="/" class="logo-link">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo" />
+        <h1>Movie<span class="text-primary">Hive</span></h1>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <nav>
+        <a routerLink="/">Home</a>
+        <a routerLink="/movies">Movies</a>
+        <a routerLink="/tv-shows">TV Shows</a>
+      </nav>
+    </div>
+
+    <div class="nav-actions">
+      <a routerLink="Home" class="search-icon">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </a>
+      <div class="btn-primary" routerLink="/login">Sign In</div>
+      <div class="btn-primary" routerLink="/login">Sign Up</div>
+    </div>
+  </div>
+</header>

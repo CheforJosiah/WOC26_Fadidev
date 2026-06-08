@@ -1,0 +1,27 @@
+<main>
+  <div class="container">
+    <form>
+      <div class="login-form">
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+        <div class="remember">
+          <input type="checkbox" id="remember-user" />
+          <label for="remember-user">Remember Me</label>
+        </div>
+        <button class="login-button" (click)="onLogin()">Login</button>
+
+        <hr />
+
+        <p>Or Login with</p>
+        <div class="login-options">
+          <div class="google-login">Google</div>
+          <div class="apple-login">Apple</div>
+        </div>
+
+        <p class="forgot-password">
+          Forgot password? <a href="#" class="forgot-password-link">Click here</a>
+        </p>
+      </div>
+    </form>
+  </div>
+</main>

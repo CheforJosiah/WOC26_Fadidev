@@ -1,0 +1,70 @@
+.container {
+    width: 500px;
+    max-height: 600px;
+    margin: 10rem auto;
+    border: 1px solid #3b82f6;
+    background-color: #fff;
+    border-radius: 8px;
+    border-radius: 18px;
+    gap: 1rem;
+    color: black;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1rem;
+}
+
+label {
+    font-size: 20px;
+    font-weight: 600;
+    color: black;
+    margin: 1rem 0;
+}
+input {
+    padding: 0.5rem;
+    font-size: 18px;
+    color: #000;
+    border: none;
+    border-radius: 12px;
+    background-color: #f5f2f2;
+    margin: 1rem 0;
+}
+
+.login-button {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 18px;
+    font-weight: 600;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 12px;
+    background-color: #3b82f6;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+.login-button:hover {
+    transform: scale(1.025);
+    transition: all 0.3s ease-in-out;
+}
+.remember {
+    display: flex;
+    gap: 10px;
+}
+.login-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+.google-login, .apple-login {
+    background-color: skyblue;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}

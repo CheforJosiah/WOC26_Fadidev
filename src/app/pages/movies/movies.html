@@ -1,0 +1,76 @@
+<app-header></app-header>
+
+<main>
+  <section class="hero-section">
+    <div class="container">
+      <h1 class="hero-title">Welcome to MovieHive!</h1>
+      <p class="hero-subtitle">
+        Explore our free movies and TV, plus discover what's trending across your favorite streaming
+        services.
+      </p>
+    </div>
+  </section>
+  <section class="filter-section">
+    <div class="filter-container">
+      <div class="filter-text">
+        <h3>Browse Movies & TV Shows &gt;</h3>
+      </div>
+      <div class="filter-grid">
+        <div class="filter-button">
+          <div class="btn">Action</div>
+        </div>
+        <div class="filter-button">
+          <div class="btn">Animation</div>
+        </div>
+        <div class="filter-button">
+          <div class="btn">Comedy</div>
+        </div>
+        <div class="filter-button">
+          <div class="btn">Crime</div>
+        </div>
+        <div class="filter-button">
+          <div class="btn">Drama</div>
+        </div>
+        <div class="filter-button">
+          <div class="btn">Horrow</div>
+        </div>
+        <div class="filter-button">
+          <div class="btn">Romance</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="movies">
+    <div class="movie-title">
+      <h3>Trending &gt;</h3>
+    </div>
+
+    @if (isLoading) {
+      <p>Loading movies...</p>
+    }
+    @if (error) {
+      <p>{{ error }}</p>
+    }
+    @if (!isLoading && !error) {
+      <div class="movies-grid">
+        @for (movie of movies; track movie.id) {
+          <div class="movie-card" [routerLink]="['/movies', movie.id]">
+            <div class="movie-image">
+              <img
+                [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+                [alt]="movie.title"
+              />
+            </div>
+            <div class="movie-info">
+              <h3>{{ movie.title }}</h3>
+              <p>{{ movie.release_date }}</p>
+              <p>Rating: ⭐ {{ movie.vote_average }}</p>
+            </div>
+          </div>
+        }
+      </div>
+    }
+  </section>
+</main>
+
+<app-footer></app-footer>
